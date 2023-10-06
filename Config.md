@@ -57,6 +57,6 @@ row_color = "#ebdbb2"
 
 - `plot_colors` sets the colors of the line plots. This list can be of any reasonable length. If there are more plots than colors in the list, it will be looped.
 
-Any unset values will use the default color for that value.
+Any unset values will use the default color for that value, which is usually one of your terminal colors.
 
 The other options seem rather self-explanatory. Feel free to open an issue if something is not clear.
