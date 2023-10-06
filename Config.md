@@ -22,6 +22,8 @@ theme = "gruvbox"
 
 then the theme should be located at `themes/gruvbox.toml`.
 
+If theme is set to "default" or not set at all, the default theme is used.
+
 ## themes spec
 
 A theme specifies hex colors for various elements of the UI.
@@ -54,5 +56,7 @@ row_color = "#ebdbb2"
 - `frame_color` and `title_color` set the color of the frames and titles of all widgets
 
 - `plot_colors` sets the colors of the line plots. This list can be of any reasonable length. If there are more plots than colors in the list, it will be looped.
+
+Any unset values will use the default color for that value.
 
 The other options seem rather self-explanatory. Feel free to open an issue if something is not clear.
