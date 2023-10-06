@@ -1,8 +1,8 @@
-# Config
+# :gear: Config
 
 The config system is rather minimal for now.
 
-## Config location
+## :file_folder: Config location
 
 jwtop will look for the config folder in 3 places:
 
@@ -12,7 +12,7 @@ jwtop will look for the config folder in 3 places:
 
 The config folder should contain a `config.toml` file and a `themes` directory.
 
-## `config.toml` spec
+## :wrench: `config.toml` spec
 
 For now, the only key allowed in the config file is the `theme` key. It's value should be a theme name that corresponds to a file in the `themes` directory. For example, if you have a `config.toml` that looks like this:
 
@@ -24,7 +24,7 @@ then the theme should be located at `themes/gruvbox.toml`.
 
 If theme is set to "default" or not set at all, the default theme is used.
 
-## themes spec
+## :art: themes spec
 
 A theme specifies hex colors for various elements of the UI.
 
